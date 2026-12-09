@@ -125,4 +125,4 @@ Verifies **8 automated test specs**:
 ## License & Author
 
 Released under the [MIT License](LICENSE).  
-Built by **[Alizhan Toleukhan](https://alizhan-t.github.io/)** ([`@Alizhan-T`](https://github.com/Alizhan-T)).
+Built and created by **[Alizhan Toleukhan](https://alizhan-t.github.io/)** ([`@Alizhan-T`](https://github.com/Alizhan-T)).
