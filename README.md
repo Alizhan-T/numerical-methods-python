@@ -105,9 +105,9 @@ python3 04_ode_solvers/sir_epidemic_model.py --no-plot
 
 ---
 
-## Testing
+## Testing 
 
-Run the automated `unittest` suite covering all 4 modules:
+Run the automated `unittest` suite covering with all 4 modules:
 
 ```bash
 python3 -m unittest discover -s tests -v
