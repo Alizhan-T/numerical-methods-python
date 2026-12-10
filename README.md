@@ -36,7 +36,7 @@
 
 ## Visual Results
 
-All plots below are generated directly by the toolkit's scripts (`--no-plot --save-plot`):
+All plots below are generated directly by the toolkit's scripts (--no-plot --save-plot):
 
 <table>
   <tr>
